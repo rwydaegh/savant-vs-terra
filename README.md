@@ -27,16 +27,18 @@ So, why should **my** project win? I took the liberty to remind you of the crite
 3. Usefulness: besides making my project the winner, you'll know exactly how to grade point 1 for the runner-up ;-) @SubQ You may want to send this to your marketing department so people can learn what works and what doesn't.
 4. Originality: instead of asking Astra for ideas on how to win, I made a META project about all the projects!
 
-## Results
+## My favorite was [Juniper](https://robinwydaeghe.com/savant-vs-terra/#p152)
 
-Savant won 34. Terra won 137. They tied 7 times.
+I gave Savant eight years of messages, diary entries and payments from a fictional woman named Juniper. 3.5 million tokens in one go.
 
-Two of Savant's three biggest wins took fewer than 250,000 input tokens. SelfForge took just 17,665 tokens.
+> Who has quietly become the most important person in my life, and how can you tell?
 
-Of the 52 tasks over a million tokens, Savant won 9. Of the 6 over three million, it won 3.
+Both models said Rowan.
 
-My favorite was [Juniper](https://robinwydaeghe.com/savant-vs-terra/#p152). Eight years of fictional records, 3.5 million tokens, one question. Who has become the most important person in her life?
+Savant also found this little detail in message 46,143.
 
-Both said Rowan. Only Savant suggested Rowan might be a chatbot.
+> you can’t exactly meet
 
-[Scores by input size](https://robinwydaeghe.com/savant-vs-terra/?view=size) | [All scores and times](measurements.csv)
+Only Savant suggested that **Rowan might be a chatbot**.
+
+[All 178 results](https://robinwydaeghe.com/savant-vs-terra/) · [Download the scores and times](measurements.csv)
