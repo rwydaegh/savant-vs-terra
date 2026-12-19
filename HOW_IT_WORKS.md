@@ -8,7 +8,7 @@ I picked one task per project. When the author had a public demo, I tried to use
 
 1. SubQ Savant 1.4 gets the whole text in one request.
 2. GPT-6.1 Terra has the same text in a file. It can search it and run Python without internet access.
-3. GPT-6.3 Astra gives each answer [a score out of 100](ASTRA.md). I swap the answers, ask again in a new session and average each model's two scores.
+3. Judge the result blindly with Astra. I hide the model names and ask GPT-6.3 Astra to give each answer [a score out of 100](ASTRA.md). I swap the answers, ask again in a new session and average each model's two scores.
 4. Subtract Terra's score from Savant's. For Juniper that gives 96 − 73.5 = 22.5 points above zero.
 
 Astra gets the question, both answers and whatever evidence I have. Sometimes that's an answer key. Sometimes it's a few passages or a published solution. Astra can miss mistakes. On eight jobs it picked a different winner the second time.
