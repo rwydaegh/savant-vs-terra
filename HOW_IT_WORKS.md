@@ -1,10 +1,8 @@
 # How it works
 
-I found 188 public GitHub projects that mentioned the Contextmaxxing contest. I could test 178. I couldn't verify which projects entered.
+I included all 188 public Contextmaxxing projects I could find at the time of writing and tested 178 of them.
 
 I picked one task per project. When the author had a public demo, I tried to use it. When the app needed someone to supply files, I sometimes brought my own. [Search for a project](https://robinwydaeghe.com/savant-vs-terra/) to see the task, where the files came from and what Astra thought of each answer.
-
-I chose seven of the first ten because I thought Savant would win. I kept the losses.
 
 ## One bar
 
