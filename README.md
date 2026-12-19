@@ -8,7 +8,7 @@ I hid the model names and asked Astra how much work each answer left me.
 
 **Savant won 34. Terra won 137. They tied 7 times.**
 
-[![One bar per project. Green bars above zero favor Savant. Purple bars below zero favor Terra.](graph.svg)](https://robinwydaeghe.com/savant-vs-terra/)
+[![One bar per project. Bars above zero favor Savant. Bars below zero favor Terra.](graph.svg)](https://robinwydaeghe.com/savant-vs-terra/)
 
 [Pick a project](https://robinwydaeghe.com/savant-vs-terra/) or [see how scores change with input size](https://robinwydaeghe.com/savant-vs-terra/?view=size).
 
