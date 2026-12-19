@@ -1,0 +1,13 @@
+model_context_window = 250000
+model_auto_compact_token_limit = 220000
+model_reasoning_effort = "high"
+approval_policy = "never"
+web_search = "disabled"
+[features]
+multi_agent_v2=false
+multi_agent=false
+shell_tool=false
+[mcp_servers.lab]
+command = "/usr/bin/python3"
+args = ["SHELL_PATH","TASK_PATH"]
+default_tools_approval_mode = "approve"

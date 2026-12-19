@@ -1,0 +1,36 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "score": {
+            "type": "integer"
+          },
+          "worked": {
+            "type": "string"
+          },
+          "gap": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "score",
+          "worked",
+          "gap"
+        ]
+      }
+    }
+  },
+  "required": [
+    "grades"
+  ]
+}
